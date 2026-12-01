@@ -1,0 +1,1416 @@
+[
+  {
+    "id": "hatha-vinyasa",
+    "name": "Hatha Vinyasa Yoga",
+    "days": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": "09:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Wellness & Relaxation",
+    "location": "Yoga Pavilion",
+    "description": "A grounding morning flow in the open-air Yoga Pavilion.",
+    "interests": [
+      "wellness",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "power-yoga",
+    "name": "Power Yoga",
+    "days": [
+      "Tuesday",
+      "Saturday"
+    ],
+    "start": "08:00",
+    "end": "09:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Fitness & Exercise",
+    "location": "Yoga Pavilion",
+    "description": "An energising yoga practice to begin the day.",
+    "interests": [
+      "wellness",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "mat-pilates",
+    "name": "Mat Pilates",
+    "days": [
+      "Thursday"
+    ],
+    "start": "08:00",
+    "end": "09:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Fitness & Exercise",
+    "location": "Yoga Pavilion",
+    "description": "A focused mat session built around strength and control.",
+    "interests": [
+      "wellness",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "beginner-yoga",
+    "name": "Beginner Yoga",
+    "days": [
+      "Sunday"
+    ],
+    "start": "08:00",
+    "end": "09:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Wellness & Relaxation",
+    "location": "Yoga Pavilion",
+    "description": "A welcoming introduction to yoga at an easy morning pace.",
+    "interests": [
+      "wellness",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "butterfly-suncatcher",
+    "name": "Butterfly Sun Catcher",
+    "days": [
+      "Monday"
+    ],
+    "start": "09:30",
+    "end": "10:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Make a colourful butterfly sun catcher.",
+    "interests": [
+      "crafts",
+      "nature"
+    ],
+    "stamp": true,
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "blooming-flower",
+    "name": "Blooming Flower",
+    "days": [
+      "Tuesday"
+    ],
+    "start": "09:30",
+    "end": "10:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Create a bright blooming-flower craft.",
+    "interests": [
+      "crafts",
+      "nature"
+    ],
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "underwater-flashlight",
+    "name": "Underwater Flashlight",
+    "days": [
+      "Wednesday"
+    ],
+    "start": "09:30",
+    "end": "10:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Make an underwater flashlight craft.",
+    "interests": [
+      "crafts",
+      "ocean"
+    ],
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "rock-painting",
+    "name": "Rock Painting",
+    "days": [
+      "Thursday"
+    ],
+    "start": "09:30",
+    "end": "10:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Turn a smooth stone into a little work of art.",
+    "interests": [
+      "crafts",
+      "nature"
+    ],
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "key-ring",
+    "name": "Key Ring",
+    "days": [
+      "Friday"
+    ],
+    "start": "09:30",
+    "end": "10:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Design a personal keepsake key ring.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "stamp": true,
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "beaded-butterfly",
+    "name": "Beaded Butterfly",
+    "days": [
+      "Saturday"
+    ],
+    "start": "09:30",
+    "end": "10:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Shape a butterfly with colourful beads.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "nature-art-clay",
+    "name": "Nature Art Clay",
+    "days": [
+      "Sunday"
+    ],
+    "start": "09:30",
+    "end": "10:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Create a nature-inspired piece with clay.",
+    "interests": [
+      "crafts",
+      "nature"
+    ],
+    "stamp": true,
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "butterfly-sanctuary",
+    "name": "Butterfly Sanctuary Tour",
+    "days": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "start": "11:00",
+    "end": "12:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Nature & Marine Discovery",
+    "location": "Kids Club",
+    "description": "Explore the resort butterfly sanctuary together.",
+    "interests": [
+      "nature",
+      "family"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "nature-club",
+    "name": "Nature Club",
+    "days": [
+      "Tuesday",
+      "Thursday",
+      "Sunday"
+    ],
+    "start": "11:00",
+    "end": "12:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Nature & Marine Discovery",
+    "location": "Kids Club",
+    "description": "A guided nature activity for curious explorers.",
+    "interests": [
+      "nature",
+      "family"
+    ],
+    "stamp": true,
+    "stampDays": [
+      "Thursday"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "hermit-crab-discovery",
+    "name": "Hermit Crab Discovery",
+    "days": [
+      "Saturday"
+    ],
+    "start": "11:00",
+    "end": "12:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Nature & Marine Discovery",
+    "location": "Kids Club",
+    "description": "Meet and learn about the resort’s hermit crabs.",
+    "interests": [
+      "nature",
+      "ocean",
+      "family"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "aqua-bike-1",
+    "name": "Aqua Bike — Class 1",
+    "days": [
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "start": "11:00",
+    "end": "11:30",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Main Pool",
+    "description": "Aqua Bike session one at the Main Pool.",
+    "interests": [
+      "fitness",
+      "water"
+    ],
+    "reservation": true,
+    "series": "aqua-bike",
+    "capacity": "Max 4 per class",
+    "note": "Class 1 of 2. Class 2 runs 11:30 AM–12:00 PM.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "aqua-bike-2",
+    "name": "Aqua Bike — Class 2",
+    "days": [
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "start": "11:30",
+    "end": "12:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Main Pool",
+    "description": "Aqua Bike session two at the Main Pool.",
+    "interests": [
+      "fitness",
+      "water"
+    ],
+    "reservation": true,
+    "series": "aqua-bike",
+    "capacity": "Max 4 per class",
+    "note": "Class 2 of 2. Class 1 runs 11:00–11:30 AM.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "swim-lesson",
+    "name": "Swim Lesson",
+    "days": [
+      "Monday"
+    ],
+    "start": "12:00",
+    "end": "13:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Family Pool",
+    "description": "A family swim lesson at the Family Pool.",
+    "interests": [
+      "water",
+      "family"
+    ],
+    "priceStatus": "complimentary",
+    "note": "Price and advance reservation requirement are not shown in the flyer."
+  },
+  {
+    "id": "leather-crafting",
+    "name": "Leather Crafting",
+    "days": [
+      "Tuesday"
+    ],
+    "start": "12:00",
+    "end": "13:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Batik Hut",
+    "description": "Make a leather craft to take home.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "price": "650 THB",
+    "capacity": "Max 6 pax",
+    "reservation": true,
+    "stamp": true
+  },
+  {
+    "id": "muay-thai-all",
+    "name": "Muay Thai For All (Fundamental)",
+    "days": [
+      "Wednesday"
+    ],
+    "start": "12:00",
+    "end": "13:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Fitness & Exercise",
+    "location": "Yoga Pavilion",
+    "description": "A fundamental Muay Thai class for all ages.",
+    "interests": [
+      "fitness",
+      "movement",
+      "family"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "jelly-candle",
+    "name": "Jelly Candle Making",
+    "days": [
+      "Thursday"
+    ],
+    "start": "12:00",
+    "end": "13:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Create a colourful jelly candle.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "price": "400 THB",
+    "capacity": "Max 15 pax",
+    "reservation": true
+  },
+  {
+    "id": "soap-painting",
+    "name": "Soap Painting",
+    "days": [
+      "Friday"
+    ],
+    "start": "12:00",
+    "end": "13:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Paint and decorate a soap keepsake.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "price": "400 THB",
+    "capacity": "Max 15 pax",
+    "reservation": true
+  },
+  {
+    "id": "jewelry-making",
+    "name": "Jewelry Making",
+    "days": [
+      "Saturday"
+    ],
+    "start": "12:00",
+    "end": "13:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Make a piece of colourful jewellery.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "price": "400 THB",
+    "capacity": "Max 10 pax",
+    "reservation": true
+  },
+  {
+    "id": "canvas-painting",
+    "name": "Canvas Painting",
+    "days": [
+      "Sunday"
+    ],
+    "start": "12:00",
+    "end": "13:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Paint your own small canvas.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "price": "400 THB",
+    "capacity": "Max 15 pax",
+    "reservation": true
+  },
+  {
+    "id": "tie-dye",
+    "name": "Tie Dye Workshop",
+    "days": [
+      "Monday"
+    ],
+    "start": "13:00",
+    "end": "14:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Batik Hut",
+    "description": "Create a one-of-a-kind tie-dye piece.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "price": "400 THB",
+    "capacity": "Max 15 pax",
+    "reservation": true
+  },
+  {
+    "id": "muay-thai-beginner",
+    "name": "Muay Thai (Beginner)",
+    "days": [
+      "Tuesday"
+    ],
+    "start": "13:00",
+    "end": "14:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Fitness & Exercise",
+    "location": "Yoga Pavilion",
+    "description": "Beginner-level Muay Thai fundamentals.",
+    "interests": [
+      "fitness",
+      "movement"
+    ],
+    "price": "300 THB",
+    "capacity": "Max 4 pax",
+    "reservation": true
+  },
+  {
+    "id": "batik-workshop",
+    "name": "Batik Workshop",
+    "days": [
+      "Wednesday"
+    ],
+    "start": "13:00",
+    "end": "14:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Batik Hut",
+    "description": "Discover batik techniques and make a patterned textile.",
+    "interests": [
+      "crafts",
+      "culture"
+    ],
+    "price": "400 THB",
+    "capacity": "Max 10 pax",
+    "reservation": true,
+    "stamp": true
+  },
+  {
+    "id": "muay-thai-intermediate",
+    "name": "Muay Thai (Intermediate)",
+    "days": [
+      "Thursday",
+      "Saturday"
+    ],
+    "start": "13:00",
+    "end": "14:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Fitness & Exercise",
+    "location": "Yoga Pavilion",
+    "description": "An intermediate Muay Thai session.",
+    "interests": [
+      "fitness",
+      "movement"
+    ],
+    "price": "300 THB",
+    "capacity": "Max 4 pax",
+    "reservation": true
+  },
+  {
+    "id": "resin-crafting",
+    "name": "Resin Crafting",
+    "days": [
+      "Friday"
+    ],
+    "start": "13:00",
+    "end": "14:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Create a resin craft keepsake.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "price": "400 THB",
+    "capacity": "Max 10 pax",
+    "reservation": true
+  },
+  {
+    "id": "elite-batik",
+    "name": "Elite Member Batik Workshop",
+    "days": [
+      "Sunday"
+    ],
+    "start": "13:00",
+    "end": "14:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Batik Hut",
+    "description": "A batik workshop for eligible Elite Members.",
+    "interests": [
+      "crafts",
+      "culture"
+    ],
+    "capacity": "Max 10 pax",
+    "reservation": true,
+    "membership": "Elite Members only",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "shave-ice",
+    "name": "Shave Ice Making",
+    "days": [
+      "Monday",
+      "Friday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Cooking & Creativity",
+    "location": "Kids Club",
+    "description": "Make a refreshing shave-ice treat.",
+    "interests": [
+      "cooking",
+      "creativity"
+    ],
+    "capacity": "Max 20 pax",
+    "reservation": true,
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "pancake-making",
+    "name": "Pancake Making",
+    "days": [
+      "Tuesday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Cooking & Creativity",
+    "location": "Kids Club",
+    "description": "Make pancakes together.",
+    "interests": [
+      "cooking",
+      "creativity"
+    ],
+    "capacity": "Max 20 pax",
+    "reservation": true,
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "cookie-making",
+    "name": "Cookie Making",
+    "days": [
+      "Wednesday",
+      "Saturday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Cooking & Creativity",
+    "location": "Kids Club",
+    "description": "Mix, shape, and make cookies.",
+    "interests": [
+      "cooking",
+      "creativity"
+    ],
+    "capacity": "Max 20 pax",
+    "reservation": true,
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "cupcake-decoration",
+    "name": "Cupcake Decoration",
+    "days": [
+      "Thursday",
+      "Sunday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Cooking & Creativity",
+    "location": "Kids Club",
+    "description": "Decorate a cupcake with your own design.",
+    "interests": [
+      "cooking",
+      "creativity"
+    ],
+    "capacity": "Max 20 pax",
+    "reservation": true,
+    "stamp": true,
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "shore-explorer",
+    "name": "Shore Explorer",
+    "days": [
+      "Monday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Nature & Marine Discovery",
+    "location": "Meet at Reef Center",
+    "description": "Join a guided discovery from the Reef Center.",
+    "interests": [
+      "nature",
+      "ocean",
+      "family"
+    ],
+    "stamp": true,
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "tide-pool-stories",
+    "name": "Tide Pool Stories",
+    "days": [
+      "Tuesday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Nature & Marine Discovery",
+    "location": "Meet at Reef Center",
+    "description": "Discover the stories of the tide pools. Recommended for kids.",
+    "interests": [
+      "nature",
+      "ocean",
+      "family"
+    ],
+    "note": "Recommended for kids.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "reef-hermit-crab",
+    "name": "Hermit Crab Discovery",
+    "days": [
+      "Wednesday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Nature & Marine Discovery",
+    "location": "Meet at Reef Center",
+    "description": "Learn about hermit crabs with the Reef Center team.",
+    "interests": [
+      "nature",
+      "ocean",
+      "family"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "scuba-dive",
+    "name": "Try Scuba Dive",
+    "days": [
+      "Thursday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Meet at Reef Center",
+    "description": "Try a scuba dive experience.",
+    "interests": [
+      "ocean",
+      "fitness"
+    ],
+    "capacity": "Max 4 pax",
+    "reservation": true,
+    "priceStatus": "complimentary",
+    "note": "Price and minimum age are not shown in the flyer."
+  },
+  {
+    "id": "sea-glass-jewelry",
+    "name": "Sea Glass Jewelry Making",
+    "days": [
+      "Friday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Meet at Reef Center",
+    "description": "Make a keepsake inspired by sea glass.",
+    "interests": [
+      "crafts",
+      "ocean",
+      "creativity"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "marine-hand-sign",
+    "name": "Marine Hand Sign",
+    "days": [
+      "Saturday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Nature & Marine Discovery",
+    "location": "Meet at Reef Center",
+    "description": "Learn a marine hand sign at the Reef Center.",
+    "interests": [
+      "nature",
+      "ocean",
+      "family"
+    ],
+    "stamp": true,
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "shell-artist",
+    "name": "Shell Artist",
+    "days": [
+      "Sunday"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Meet at Reef Center",
+    "description": "Create shell-inspired art.",
+    "interests": [
+      "crafts",
+      "ocean",
+      "creativity"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "pirate-of-merlin",
+    "name": "Pirate Of Merlin (Kids)",
+    "days": [
+      "Monday"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Entertainment & Social",
+    "location": "Family Pool",
+    "description": "A kids-focused Pirate of Merlin activity at the Family Pool.",
+    "interests": [
+      "family",
+      "water"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "aqua-aerobics",
+    "name": "Aqua Aerobics (Teens & Adults)",
+    "days": [
+      "Tuesday",
+      "Thursday"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Family Pool",
+    "description": "Aqua aerobics at the Family Pool for teens and adults.",
+    "interests": [
+      "fitness",
+      "water"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "aqua-basketball",
+    "name": "Aqua Basketball (Teens & Adults)",
+    "days": [
+      "Wednesday"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Family Pool",
+    "description": "Aqua basketball at the Family Pool for teens and adults.",
+    "interests": [
+      "fitness",
+      "water"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "pool-dodgeball",
+    "name": "Pool Dodgeball (Kids)",
+    "days": [
+      "Friday"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Family Pool",
+    "description": "A kids pool dodgeball game.",
+    "interests": [
+      "family",
+      "water"
+    ],
+    "stamp": true,
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "floating-mat",
+    "name": "Floating Mat Exercise (Teens & Adults)",
+    "days": [
+      "Saturday"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Family Pool",
+    "description": "Exercise on a floating mat.",
+    "interests": [
+      "fitness",
+      "water"
+    ],
+    "stamp": true,
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "pool-obstacle",
+    "name": "Pool Obstacle (Kids)",
+    "days": [
+      "Sunday"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Family Pool",
+    "description": "A kids pool obstacle activity.",
+    "interests": [
+      "family",
+      "water"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "front-yard-fun",
+    "name": "Front Yard Fun Games",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "start": "15:00",
+    "end": "17:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn",
+    "description": "Drop into front-yard fun games on the Beach Lawn.",
+    "interests": [
+      "games",
+      "family",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "foot-golf",
+    "name": "Foot Golf",
+    "days": [
+      "Monday"
+    ],
+    "start": "16:00",
+    "end": "17:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn 3",
+    "description": "Try foot golf on the lawn.",
+    "interests": [
+      "games",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "foam-party",
+    "name": "Foam Party",
+    "days": [
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "start": "16:00",
+    "end": "16:30",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Water & Pool Fun",
+    "location": "Family Pool",
+    "description": "A short foam party by the Family Pool.",
+    "interests": [
+      "family",
+      "water"
+    ],
+    "note": "Short session: 4:00–4:30 PM.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "kids-muay-thai",
+    "name": "Kids Muay Thai (Fundamental)",
+    "days": [
+      "Wednesday",
+      "Sunday"
+    ],
+    "start": "16:00",
+    "end": "17:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Fitness & Exercise",
+    "location": "Yoga Pavilion",
+    "description": "Fundamental Muay Thai for kids.",
+    "interests": [
+      "fitness",
+      "family"
+    ],
+    "stamp": true,
+    "stampDays": [
+      "Wednesday"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "teq-ball",
+    "name": "Teq Ball",
+    "days": [
+      "Friday"
+    ],
+    "start": "16:00",
+    "end": "17:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn",
+    "description": "Play Teq Ball on the Beach Lawn.",
+    "interests": [
+      "games",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "football",
+    "name": "Football",
+    "days": [
+      "Monday",
+      "Saturday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn",
+    "description": "Join a game of football on the Beach Lawn.",
+    "interests": [
+      "games",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "sunset-yoga",
+    "name": "Sunset yoga",
+    "days": [
+      "Monday",
+      "Thursday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Wellness & Relaxation",
+    "location": "Yoga Pavilion",
+    "description": "Wind down with sunset yoga.",
+    "interests": [
+      "wellness",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "basketball-3v3",
+    "name": "3V3 Basketball",
+    "days": [
+      "Tuesday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn",
+    "description": "A three-on-three basketball game.",
+    "interests": [
+      "games",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "teq-ball-evening",
+    "name": "Teq Ball",
+    "days": [
+      "Wednesday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn",
+    "description": "Play Teq Ball on the Beach Lawn.",
+    "interests": [
+      "games",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "foot-bowling",
+    "name": "Foot bowling",
+    "days": [
+      "Thursday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn",
+    "description": "Try foot bowling on the Beach Lawn.",
+    "interests": [
+      "games",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "muay-thai-pro",
+    "name": "Muay Thai For Pro (Advance)",
+    "days": [
+      "Friday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Fitness & Exercise",
+    "location": "Yoga Pavilion",
+    "description": "Advanced Muay Thai for experienced participants.",
+    "interests": [
+      "fitness",
+      "movement"
+    ],
+    "price": "900 THB",
+    "capacity": "Max 4 pax",
+    "reservation": true
+  },
+  {
+    "id": "beach-volleyball",
+    "name": "Beach Volleyball",
+    "days": [
+      "Sunday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Teens & adults"
+    ],
+    "category": "Sports & Games",
+    "location": "Beach Lawn",
+    "description": "Play beach volleyball by the shore.",
+    "interests": [
+      "games",
+      "movement"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "marshmallow",
+    "name": "Sweet Sunset Marshmallow",
+    "days": [
+      "Monday",
+      "Friday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Entertainment & Social",
+    "location": "Beach Lawn 3",
+    "description": "A sweet sunset activity for kids.",
+    "interests": [
+      "family",
+      "social"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "henna-tattoo",
+    "name": "Henna Tattoo",
+    "days": [
+      "Tuesday",
+      "Sunday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "A henna tattoo activity for kids.",
+    "interests": [
+      "crafts",
+      "culture"
+    ],
+    "stamp": true,
+    "stampDays": [
+      "Tuesday"
+    ],
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "face-painting",
+    "name": "Face Painting",
+    "days": [
+      "Wednesday",
+      "Saturday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Choose a face-painting design.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "glitter-tattoo",
+    "name": "Glitter Tattoo",
+    "days": [
+      "Thursday"
+    ],
+    "start": "17:00",
+    "end": "18:00",
+    "audience": [
+      "Kids"
+    ],
+    "category": "Arts, Crafts & Culture",
+    "location": "Kids Club",
+    "description": "Add a little sparkle with a glitter tattoo.",
+    "interests": [
+      "crafts",
+      "creativity"
+    ],
+    "note": "For kids activities, meet at Kids Club 10 minutes before class.",
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "ps5-competition",
+    "name": "PlayStation 5 Competition",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "start": "18:00",
+    "end": "19:00",
+    "audience": [
+      "Teens"
+    ],
+    "category": "Entertainment & Social",
+    "location": "Beach Grill Pavilion",
+    "description": "A friendly PlayStation 5 competition.",
+    "interests": [
+      "games",
+      "social"
+    ],
+    "priceStatus": "complimentary"
+  },
+  {
+    "id": "movie-night",
+    "name": "Movie Night",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "start": "19:00",
+    "end": "20:00",
+    "audience": [
+      "Family (all ages)"
+    ],
+    "category": "Entertainment & Social",
+    "location": "Beach Lawn",
+    "description": "Settle in for movie night on the Beach Lawn.",
+    "interests": [
+      "family",
+      "social"
+    ],
+    "priceStatus": "complimentary"
+  }
+]
