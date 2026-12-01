@@ -22,3 +22,8 @@ html,body,#root{overflow-x:hidden}.hero-copy h1{font-size:clamp(35px,8vw,92px)}.
 .activity-image span{position:absolute;left:5px;bottom:5px;padding:3px 6px;background:rgba(14,34,29,.72);color:#fff;font-size:9px;line-height:1.2;letter-spacing:.04em;text-shadow:none}
 @media(max-width:760px){.hero-photo{min-height:520px;background-position:58% center}.hero-copy{max-width:680px}}
 @media(max-width:560px){.hero-photo{min-height:500px;background-position:58% center}.activity-card{grid-template-columns:42px 19px 72px minmax(0,1fr);gap:7px}.activity-image{width:72px;height:68px}}
+
+/* QR signs keep the discovery secret until the guest scans. */
+.signage-scan-cue{font:600 14px var(--serif);letter-spacing:.2em;color:#ead58f;margin:22px auto 2px}
+.signage-qr{margin:8px auto 8px;width:142px;height:142px}
+.signage-tagline{margin:10px 0;color:#d0bd78}
