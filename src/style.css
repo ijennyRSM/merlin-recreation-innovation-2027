@@ -27,3 +27,24 @@ html,body,#root{overflow-x:hidden}.hero-copy h1{font-size:clamp(35px,8vw,92px)}.
 .signage-scan-cue{font:600 14px var(--serif);letter-spacing:.2em;color:#ead58f;margin:22px auto 2px}
 .signage-qr{margin:8px auto 8px;width:142px;height:142px}
 .signage-tagline{margin:10px 0;color:#d0bd78}
+
+/* Full-height Hidden World marker composition */
+.signage-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.signage{padding:14px;background:#e9e1cf;border-color:#c8b982}
+.signage-inner{min-height:620px;padding:30px 30px 28px;justify-content:space-between;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#2b4a40 0%,#1c352e 48%,#10231f 100%);border-color:#d2b761;outline-color:#bda767}
+.signage-inner:before{content:"";position:absolute;left:50%;top:53%;width:min(76%,320px);aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid rgba(201,174,99,.16);border-radius:50%;box-shadow:0 0 0 16px rgba(201,174,99,.035),0 0 0 34px rgba(201,174,99,.025);pointer-events:none}
+.signage-brand,.signage-rule,.signage-inner>.eyebrow,.signage-scan-cue,.signage-qr,.signage-tagline{position:relative;z-index:1}
+.signage-brand{font-size:10px;letter-spacing:.16em}
+.signage-rule{width:88%;margin:0 auto;height:1px;background:linear-gradient(90deg,transparent,#d3b45f,transparent)}
+.signage-inner>.eyebrow{font-size:11px;letter-spacing:.22em;color:#d6b85f;margin:4px 0}
+.signage-scan-cue{display:flex;align-items:center;justify-content:center;gap:18px;font:600 clamp(25px,3vw,38px) var(--serif);letter-spacing:.23em;color:#f0d88e;margin:4px auto;text-shadow:0 2px 20px rgba(219,184,94,.22)}
+.signage-scan-cue:before,.signage-scan-cue:after{content:"";display:block;width:clamp(18px,4vw,46px);height:1px;background:#c9ad68;opacity:.72}
+.signage-qr{width:202px;height:202px;padding:10px;margin:4px auto;background:#fff;border:1px solid #e7d590;box-shadow:0 0 0 7px rgba(214,183,94,.12),0 12px 40px rgba(0,0,0,.2)}
+.signage-qr img{width:180px;height:180px}
+.signage-tagline{font:italic 19px var(--serif);letter-spacing:.02em;margin:4px 0 2px;color:#dec676}
+@media(max-width:760px){.signage-grid{grid-template-columns:1fr;gap:18px}.signage-inner{min-height:560px;padding:26px 22px}.signage-scan-cue{font-size:30px}.signage-qr{width:194px;height:194px}.signage-qr img{width:172px;height:172px}}
+@media print{.signage-grid{display:block}.signage{padding:8mm;background:#eee7d6}.signage-inner{height:262mm;min-height:262mm;padding:18mm 16mm 16mm;justify-content:space-between}.signage-brand{font-size:11pt}.signage-inner>.eyebrow{font-size:13pt}.signage-scan-cue{font-size:34pt;gap:8mm}.signage-qr{width:62mm;height:62mm;padding:3mm}.signage-qr img{width:56mm;height:56mm}.signage-tagline{font-size:19pt}.signage:last-child{break-after:auto;page-break-after:auto}}
+@media print{
+  .signage{padding:6mm}
+  .signage-inner{height:260mm;min-height:260mm;padding:16mm 14mm 15mm}
+}
